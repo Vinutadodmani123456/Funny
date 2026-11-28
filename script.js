@@ -19,6 +19,12 @@ const uselessReplies = [
     gif: "assets/maaro.gif",
   },
   {
+    text: "Dudd yaar nim appa kodtana? First recharge my server! 💸",
+    tag: "🔊 Playing: Kannada Meme",
+    sound: "assets/dudd.mp3",
+    gif: "assets/dudd.gif",
+  },
+  {
     text: "Aayein? Baigan! 🍆",
     tag: "🔊 Playing: Aayein Meme",
     sound: "assets/aayein.mp3",
